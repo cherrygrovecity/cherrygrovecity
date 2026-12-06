@@ -19,6 +19,8 @@ ${\text{\it\color{#87CEFA}{theyㅤㅤㅤㅤ.ㅤㅤㅤㅤhe}}}$
 
 [tumblr](https://www.tumblr.com/becquerelium)
 
+[since we're getting jolly, decorate my tree ^_^](https://colormytree.me/2026/01M96V5R4K3CGPTZH5DNRZ3RBN)
+
 <div align="center">
 
 <img alt="my-blinkie" src="https://github.com/user-attachments/assets/3bf3f931-817d-43b0-aa40-f41db76939b2" />
