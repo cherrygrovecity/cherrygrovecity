@@ -2,7 +2,9 @@
 
 ![](https://komarev.com/ghpvc/?username=cherrygrovecity&color=4baff4&style=plastic&label=bird)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Playfair&duration=2500&pause=500&color=71BEF7CD&center=true&vCenter=true&multiline=true&width=435&height=60&lines=down+on+your+luck;%E3%85%A4%E3%85%A4%E3%85%A4that's+how+life+goes)](https://git.io/typing-svg)
+${\text{\it\color{#87CEFA}{down on your luck}}}$
+
+${\text{\it\color{#87CEFA}{that's how life goes}}}$
 
 <img alt="credz to @cherrygrovecity in most socials" src="https://github.com/user-attachments/assets/336ce160-f6c6-451b-9cef-1d959ff7d5d5" />
 
