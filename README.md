@@ -6,7 +6,8 @@ ${\text{\it\color{#87CEFA}{down on your luck}}}$
 
 ${\text{\it\color{#87CEFA}{that's how life goes}}}$
 
-<img alt="credz to @cherrygrovecity in most socials" src="https://github.com/user-attachments/assets/336ce160-f6c6-451b-9cef-1d959ff7d5d5" />
+<img alt="credits to @cherrygrovecity on all socials" src="https://github.com/user-attachments/assets/187af481-68ce-42c6-90f4-5b2f2bb17fed" />
+
 
 
 
